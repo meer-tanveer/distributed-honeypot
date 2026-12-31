@@ -1,0 +1,32 @@
+# Local environments and configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*.ppk
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local records and analysis output
+*.log
+*.log.*
+*.jsonl
+results*.json
+benchmark*.json
+benchmark*.png
+*.csv
+*.mkv
+*.mp4
+*.zip
+*.pptx
