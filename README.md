@@ -25,12 +25,11 @@ sudo apt update
 sudo apt install -y git python3 python3-pip python3-venv python3-dev build-essential openmpi-bin libopenmpi-dev
 ```
 
-On this repository's GitHub page, open **Code → HTTPS** and copy the clone URL. Run the commands below and paste the URL when prompted.
+Clone the repository and navigate to the project directory.
 
 ```bash
-read -r -p "Repository HTTPS URL: " repo
-git clone "$repo" honeypot-pdc
-cd honeypot-pdc
+git clone https://github.com/meer-tanveer/distributed-honeypot.git
+cd distributed-honeypot
 ```
 
 Alternatively, use **Code → Download ZIP**, extract it and open a terminal inside the extracted folder. Skip the clone commands in that case.
